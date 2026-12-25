@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>윤영숙 | 코웨이 코디, 불당지국</title>
+<meta name="description" content="정수기, 공기청정기, 비데, 매트리스 렌탈 상담. 편하게 연락 주세요!">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cjfghksals.github.io/yoon-cody/">
+<meta property="og:title" content="윤영숙 | 코웨이 코디, 불당지국">
+<meta property="og:description" content="정수기, 공기청정기, 비데, 매트리스 렌탈 상담. 편하게 연락 주세요!">
+<meta property="og:image" content="https://cjfghksals.github.io/yoon-cody/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;800&family=IBM+Plex+Sans+KR:wght@400;600&family=Nanum+Pen+Script&display=swap">
+<style>
+:root{color-scheme:light;--pink:#e9bab5;--wine:#4a0f24;--soft:#7a4253}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--pink)}
+body{margin:0 auto;max-width:480px;background:#fff;color:var(--wine);font:400 1.0625rem/1.65 'IBM Plex Sans KR',sans-serif;word-break:keep-all;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+a,button{color:inherit;font:inherit;text-decoration:none;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+[data-i] svg{width:24px;height:24px;display:block}
+p{margin:0}
+
+.photo{position:relative;background:var(--pink);height:clamp(380px,59svh,560px);overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:1}
+h1{margin:14px 0 0;padding:0 22px;font:800 4.25rem/1.1 Hahmlet,serif}
+.role{padding:4px 22px 0;font:300 1.375rem/1.5 Hahmlet,serif}
+.letter{text-wrap:balance;padding:26px 22px 34px;font:400 1.75rem/1.35 'Nanum Pen Script',cursive}
+
+.rows{border-top:1px solid #efd5d0;margin:0 22px}
+.rows>*{display:flex;width:100%;align-items:center;gap:16px;min-height:72px;border-bottom:1px solid #efd5d0;text-align:left}
+.rows b{display:block;font-weight:600;font-size:1.25rem;line-height:1.35}
+.rows small{font-size:.9375rem;color:var(--soft)}
+
+.items{background:var(--pink);margin-top:44px;padding:40px 22px 44px}
+h2{margin:0 0 18px;font:800 1.875rem/1.35 Hahmlet,serif}
+.items div{display:flex;flex-wrap:wrap;gap:10px}
+.items a{display:flex;align-items:center;min-height:52px;padding:0 18px;background:#fff;border-radius:6px;font-weight:600;font-size:1.125rem}
+.items p{margin-top:18px}
+
+.bar{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:480px;display:grid;grid-template-columns:1fr 1fr;z-index:2;padding-bottom:env(safe-area-inset-bottom);background:#fee500}
+.bar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:68px;font-size:1.1875rem;font-weight:600}
+.bar .tel{background:var(--wine);color:#fff}.bar .talk{color:#191600}
+</style>
+</head>
+<body>
+<div class="photo">
+  <img src="photo.jpg" alt="코웨이 코디 윤영숙">
+</div>
+<h1 data-f="name"></h1>
+<p class="role">코웨이 코디, <span data-f="branch"></span></p>
+<p class="letter">좋은 물, 맑은 공기는 매일 쓰는 거라서 제 집처럼 꼼꼼히 봐 드려요. 편하게 연락 주세요!</p>
+
+<div class="rows">
+  <a data-a="tel"><span data-i="tel"></span><span><small>휴대전화</small><b data-f="phone"></b></span></a>
+  <a data-a="sms"><span data-i="sms"></span><span><small>통화가 어려우시면</small><b>문자 보내기</b></span></a>
+  <a data-a="save"><span data-i="save"></span><span><small>휴대폰 주소록에</small><b>연락처 저장</b></span></a>
+  <button data-a="share"><span data-i="share"></span><span><small>필요한 분께</small><b>명함 전달하기</b></span></button>
+</div>
+
+<section class="items">
+  <h2>무엇이 필요하세요?</h2>
+  <div><a data-ask="정수기">정수기</a><a data-ask="공기청정기">공기청정기</a><a data-ask="비데">비데</a><a data-ask="매트리스">매트리스</a><a data-ask="정기 점검">정기 점검</a><a data-ask="필터 교체">필터 교체</a></div>
+  <p>누르면 상담 문자가 미리 써져 있어요.</p>
+</section>
+
+<nav class="bar"><a class="talk" href="#" data-a="kakao"><span data-i="kakao"></span>카카오톡</a><a class="tel" data-a="tel"><span data-i="tel"></span>전화하기</a></nav>
+<script src="card.js"></script>
+</body>
+</html>
