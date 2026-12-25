@@ -3,7 +3,7 @@ const CARD = {
   name: '윤영숙',
   branch: '불당지국',
   phone: '010-4124-6388',
-  kakao: 'https://open.kakao.com/o/seL6T22i', // 카카오톡 1:1 오픈채팅
+  kakao: 'https://open.kakao.com/o/sFFC622i', // 카카오톡 오픈프로필
 };
 
 {
